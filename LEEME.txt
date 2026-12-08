@@ -1,0 +1,1 @@
+Version movil HTML5 de Guerra Espacial 2.0 con controles tactiles. Abre index.html en Chrome para probar. Esto aun NO es una APK; es la version adaptada que luego empaquetaremos para Android.
